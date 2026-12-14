@@ -10,6 +10,13 @@ each with provenance offsets and an honest confidence score.**
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![AtillAI](https://img.shields.io/badge/by-AtillAI-orange)](https://atillai.ir)
 
+![Extraction report: per-field confidence on the demo invoice and exhaustive single-digit mutation rejection for national code and IBAN validators](docs/assets/results.svg)
+
+![Pipeline: raw OCR through cleanup, extractors and validators to a DocumentResult with offsets and confidence](docs/assets/architecture.svg)
+
+*Figures are generated from live measurements, not illustrations — regenerate with
+`PYTHONPATH=src python3 scripts/plot_results.py`.*
+
 Raw OCR of a Persian invoice is not data. It is Arabic code points mixed
 with Persian ones, broken ZWNJ, three digit systems on one page, and
 10-digit strings that *look* like national codes. This library turns that

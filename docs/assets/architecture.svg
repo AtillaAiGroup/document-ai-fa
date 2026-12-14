@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img">
+<rect width="1200" height="540" fill="#EEF3F8"/>
+<line x1="0" y1="0" x2="0" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="40" y1="0" x2="40" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="80" y1="0" x2="80" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="120" y1="0" x2="120" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="160" y1="0" x2="160" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="200" y1="0" x2="200" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="240" y1="0" x2="240" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="280" y1="0" x2="280" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="320" y1="0" x2="320" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="360" y1="0" x2="360" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="400" y1="0" x2="400" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="440" y1="0" x2="440" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="480" y1="0" x2="480" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="520" y1="0" x2="520" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="560" y1="0" x2="560" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="600" y1="0" x2="600" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="640" y1="0" x2="640" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="680" y1="0" x2="680" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="720" y1="0" x2="720" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="760" y1="0" x2="760" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="800" y1="0" x2="800" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="840" y1="0" x2="840" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="880" y1="0" x2="880" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="920" y1="0" x2="920" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="960" y1="0" x2="960" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="1000" y1="0" x2="1000" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="1040" y1="0" x2="1040" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="1080" y1="0" x2="1080" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="1120" y1="0" x2="1120" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="1160" y1="0" x2="1160" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="1200" y1="0" x2="1200" y2="540" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="0" x2="1200" y2="0" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="40" x2="1200" y2="40" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="80" x2="1200" y2="80" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="120" x2="1200" y2="120" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="160" x2="1200" y2="160" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="240" x2="1200" y2="240" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="280" x2="1200" y2="280" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="320" x2="1200" y2="320" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="360" x2="1200" y2="360" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="400" x2="1200" y2="400" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="440" x2="1200" y2="440" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="480" x2="1200" y2="480" stroke="#C9D8E8" stroke-width="1"/>
+<line x1="0" y1="520" x2="1200" y2="520" stroke="#C9D8E8" stroke-width="1"/>
+<rect x="18" y="18" width="1164" height="504" fill="none" stroke="#12263A" stroke-width="2"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker></defs>
+<text x="56" y="72" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#12263A">PIPELINE · RAW OCR → VALIDATED FIELDS</text>
+<rect x="64" y="116" width="250" height="330" fill="#FFFFFF" stroke="#12263A" stroke-width="2"/>
+<path d="M274 116 L314 156 L274 156 Z" fill="#C9D8E8" stroke="#12263A"/>
+<rect x="92" y="176" width="180" height="11" fill="#C9D8E8"/>
+<rect x="92" y="210" width="210" height="11" fill="#C9D8E8"/>
+<rect x="92" y="244" width="150" height="11" fill="#C0392B"/>
+<rect x="92" y="278" width="205" height="11" fill="#C9D8E8"/>
+<rect x="92" y="312" width="120" height="11" fill="#C9D8E8"/>
+<rect x="92" y="346" width="195" height="11" fill="#C0392B"/>
+<rect x="92" y="380" width="165" height="11" fill="#C9D8E8"/>
+<rect x="92" y="414" width="90" height="11" fill="#C9D8E8"/>
+<text x="189" y="478" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#12263A">raw OCR text</text>
+<rect x="420" y="116" width="700" height="68" fill="#FFFFFF" fill-opacity="0.78" stroke="#1D5FA8" stroke-width="2"/>
+<text x="448" y="146" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#12263A">01  cleanup_ocr</text>
+<text x="448" y="170" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#5A7186">code points · digits · ZWNJ — mechanical errors only</text>
+<line x1="770" y1="184" x2="770" y2="200" stroke="#C0392B" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="420" y="202" width="700" height="68" fill="#FFFFFF" fill-opacity="0.78" stroke="#1D5FA8" stroke-width="2"/>
+<text x="448" y="232" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#12263A">02  extractors</text>
+<text x="448" y="256" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#5A7186">Jalali dates · amounts · codes · IBAN · mobile · email</text>
+<line x1="770" y1="270" x2="770" y2="286" stroke="#C0392B" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="420" y="288" width="700" height="68" fill="#FFFFFF" fill-opacity="0.78" stroke="#1D5FA8" stroke-width="2"/>
+<text x="448" y="318" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#12263A">03  validators</text>
+<text x="448" y="342" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#5A7186">checksum · mod-97 · real Jalali calendar — or the field is dropped</text>
+<line x1="770" y1="356" x2="770" y2="372" stroke="#C0392B" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="420" y="374" width="700" height="68" fill="#FFFFFF" fill-opacity="0.78" stroke="#C0392B" stroke-width="2"/>
+<text x="448" y="404" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#12263A">04  DocumentResult</text>
+<text x="448" y="428" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#5A7186">fields + provenance offsets + confidence → auto-accept / human review</text>
+<line x1="314" y1="281" x2="412" y2="281" stroke="#C0392B" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>
